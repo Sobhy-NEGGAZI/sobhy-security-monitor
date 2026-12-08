@@ -1,0 +1,4 @@
+SecurityMonitor_Logs/
+*.log
+*.tmp
+Rapport_*.html
